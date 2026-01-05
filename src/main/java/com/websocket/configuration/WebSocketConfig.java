@@ -17,7 +17,6 @@ import org.springframework.web.socket.config.annotation.WebSocketHandlerRegistry
 @EnableWebSocket
 public class WebSocketConfig implements WebSocketConfigurer {
 
-
     /**
      * @param registry
      *     // Overriding a method which register the socket

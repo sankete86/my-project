@@ -8,7 +8,6 @@ public class HomeController {
 
     /**
      * Handles GET requests to the "/" endpoint.
-     *
      * @return View name for the client page.
      */
     @GetMapping("/")
